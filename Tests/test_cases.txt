@@ -1,0 +1,141 @@
+Robot Task Dispatcher - Test Cases
+CS212 Data Structures | Team 86
+
+Restart the program before each test. Keys are typed in order, each followed by Enter.
+The first number of each group is the menu option.
+
+Test 1: Queue - Normal
+  Description : Create tasks 10 and 20, show commands
+  Keys typed  : 5 10, 5 20, 12
+  Expected    : Queue elements: 10 20; next task 10
+  Actual      : Queue elements: 10 20 | Next task: 10
+  Outcome     : PASS
+  Screenshot  : Screenshots/Test01*.png
+
+Test 2: Queue - Empty
+  Description : Dispatch with no commands
+  Keys typed  : 6
+  Expected    : "Queue is Empty"
+  Actual      : "Queue is Empty"
+  Outcome     : PASS
+  Screenshot  : Screenshots/Test02*.png
+
+Test 3: Queue - Invalid
+  Description : Create task 10 twice, then task -3
+  Keys typed  : 5 10, 5 10, 5 -3
+  Expected    : Duplicate and invalid ID rejected
+  Actual      : "ID already exists", "Invalid task ID"
+  Outcome     : PASS
+  Screenshot  : Screenshots/Test03a/b*.png
+
+Test 4: Stack - Normal
+  Description : Dispatch tasks 10 and 20, show commands
+  Keys typed  : 1 101 80, 5 10, 5 20, 6, 6, 12
+  Expected    : Top of stack is 20
+  Actual      : Stack (top to bottom): 20 10
+  Outcome     : PASS
+  Screenshot  : Screenshots/Test04*.png
+
+Test 5: Stack - Empty
+  Description : Undo with nothing finished
+  Keys typed  : 7
+  Expected    : "Stack is empty!"
+  Actual      : "Stack is empty!"
+  Outcome     : PASS
+  Screenshot  : Screenshots/Test05*.png
+
+Test 6: Stack - Invalid
+  Description : Undo twice after one dispatch
+  Keys typed  : 1 101 80, 5 10, 6, 7, 7
+  Expected    : First undo works, second is refused
+  Actual      : "10 popped", then "Stack is empty!"
+  Outcome     : PASS
+  Screenshot  : Screenshots/Test06a/b*.png
+
+Test 7: Linked List - Normal
+  Description : Add robot 101 with 90%, show robots
+  Keys typed  : 1 101 90, 4
+  Expected    : Robot listed as Free
+  Actual      : Robot 101 | Battery 90% | Free
+  Outcome     : PASS
+  Screenshot  : Screenshots/Test07*.png
+
+Test 8: Linked List - Empty
+  Description : Show robots with none added
+  Keys typed  : 4
+  Expected    : "No robots"
+  Actual      : "No robots"
+  Outcome     : PASS
+  Screenshot  : Screenshots/Test08*.png
+
+Test 9: Linked List - Invalid
+  Description : Add robot 101 twice; remove robot 555
+  Keys typed  : 1 101 90, 1 101 50, 2 555
+  Expected    : Duplicate and missing ID handled
+  Actual      : "Robot ID already exists", "Robot not found"
+  Outcome     : PASS
+  Screenshot  : Screenshots/Test09a/b*.png
+
+Test 10: BST - Normal
+  Description : Insert 50, 30, 70; show tasks
+  Keys typed  : 5 50, 5 30, 5 70, 9
+  Expected    : Inorder 30 50 70
+  Actual      : Inorder: 30 50 70 | Preorder: 50 30 70
+  Outcome     : PASS
+  Screenshot  : Screenshots/Test10*.png
+
+Test 11: BST - Empty
+  Description : Search task 42 in an empty tree
+  Keys typed  : 8 42
+  Expected    : "Task not found"
+  Actual      : "Task not found"
+  Outcome     : PASS
+  Screenshot  : Screenshots/Test11*.png
+
+Test 12: BST - Invalid
+  Description : Insert task 50 twice
+  Keys typed  : 5 50, 5 50
+  Expected    : "ID already exists"
+  Actual      : "ID already exists"
+  Outcome     : PASS
+  Screenshot  : Screenshots/Test12*.png
+
+Test 13: Sorting - Normal
+  Description : Robots at 75%, 15%, 45%; sort
+  Keys typed  : 1 1 75, 1 2 15, 1 3 45, 10
+  Expected    : 15%, 45%, 75%
+  Actual      : Robot 2 15%, Robot 3 45%, Robot 1 75%
+  Outcome     : PASS
+  Screenshot  : Screenshots/Test13*.png
+
+Test 14: Sorting - Empty
+  Description : Sort with no robots
+  Keys typed  : 10
+  Expected    : "No robots to sort"
+  Actual      : "No robots to sort"
+  Outcome     : PASS
+  Screenshot  : Screenshots/Test14*.png
+
+Test 15: Sorting - Boundary
+  Description : Sort with one robot
+  Keys typed  : 1 1 50, 10
+  Expected    : Single robot shown
+  Actual      : Robot 1 | Battery 50%
+  Outcome     : PASS
+  Screenshot  : Screenshots/Test15*.png
+
+Test 16: Menu - Invalid
+  Description : Type "abc", then 99
+  Keys typed  : abc, 99
+  Expected    : "Invalid Choice", menu shown again
+  Actual      : "Invalid Choice" twice
+  Outcome     : PASS
+  Screenshot  : Screenshots/Test16a/b*.png
+
+Test 17: All - Integration
+  Description : Create 50 and 60, delete 50, dispatch with no free robot
+  Keys typed  : 5 50, 5 60, 11 50, 6, 6
+  Expected    : 50 skipped; 60 returns to queue
+  Actual      : "Task 50 was deleted, so it is skipped." / "No free robot..."
+  Outcome     : PASS
+  Screenshot  : Screenshots/Test17a/b*.png
