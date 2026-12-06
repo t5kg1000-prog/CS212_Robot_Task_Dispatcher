@@ -12,10 +12,10 @@ It uses a Queue, a Stack, a Linked List and a Binary Search Tree, all written by
 
 | Name | ID | Role |
 |---|---|---|
-| Abdelkarim Ahmed Abdelkarim Ammar Tag Eldin | 200067166 | Team Leader, Big-O analysis |
+| Abdelkarim Ahmed Abdelkarim Ammar Tag Eldin | 200067166 | Team Leader, Sort and Big-O analysis |
 | Abdullah ElSayed Ali Ridwan Darwesh | 200069143 | Queue |
 | Mahmoud Mohamed Mahmoud Al-Baz | 200085156 | Stack |
-| Mahmoud Mohamed Abdulhamid Abdulrahim | 200065701 | Linked List and Sort |
+| Mahmoud Mohamed Abdulhamid Abdulrahim | 200065701 | Linked List |
 | Youssef Mohamed Saeed Mohamed Hassan | 200067614 | Binary Search Tree |
 | Amr Hasan Ahmed Muhammad Aly | 200072140 | Integration (main) |
 
